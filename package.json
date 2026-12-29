@@ -1,0 +1,24 @@
+{
+  "name": "js-essential-for-automation",
+  "version": "1.0.0",
+  "description": "learning js and node.js",
+  "keywords": [
+    "js",
+    "node.js"
+  ],
+  "homepage": "https://github.com/mongasahil/learningCoreJS#readme",
+  "bugs": {
+    "url": "https://github.com/mongasahil/learningCoreJS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mongasahil/learningCoreJS.git"
+  },
+  "license": "ISC",
+  "author": "sahil",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
